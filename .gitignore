@@ -1,0 +1,13 @@
+# Virtual environment (each person creates their own)
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# University data: keep private until the teacher allows publishing it
+data/raw/
+data/first_year_long.csv
+
+# Empty leftover file
+gishd

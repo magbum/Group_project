@@ -1,0 +1,38 @@
+{
+  "chosen": "RandomForest",
+  "results": {
+    "LogisticRegression": {
+      "accuracy": 0.861,
+      "recall": 0.875,
+      "precision": 0.403,
+      "confusion_matrix": [
+        [
+          1019,
+          166
+        ],
+        [
+          16,
+          112
+        ]
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.852,
+      "recall": 0.922,
+      "precision": 0.391,
+      "confusion_matrix": [
+        [
+          1001,
+          184
+        ],
+        [
+          10,
+          118
+        ]
+      ]
+    }
+  },
+  "risk_threshold": 0.1,
+  "train_rows": 5294,
+  "test_rows": 1313
+}

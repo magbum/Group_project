@@ -1,0 +1,39 @@
+program,degree,subject,credits,history_subject
+Artificial Intelligence,bachelor,Mathematics 1-2,12,MATH
+Artificial Intelligence,bachelor,Physics 1-2,10,Physics
+Artificial Intelligence,bachelor,Academic Writing,4,
+Artificial Intelligence,bachelor,Programming 1-2,10,
+Artificial Intelligence,bachelor,Foreign Language 1,4,
+Artificial Intelligence,bachelor,Foreign Language 2,4,
+Artificial Intelligence,bachelor,New History of Uzbekistan,4,History of Uzbekistan
+Artificial Intelligence,bachelor,Philosophy,4,Philosophy
+Artificial Intelligence,bachelor,Religious Studies,4,Religious study
+Artificial Intelligence,bachelor,Data Structures and Algorithms,4,
+Cybersecurity,bachelor,Mathematics 1-2,12,MATH
+Cybersecurity,bachelor,Physics 1-2,10,Physics
+Cybersecurity,bachelor,Academic Writing,4,
+Cybersecurity,bachelor,Programming 1-2,10,
+Cybersecurity,bachelor,Foreign Language 1,4,
+Cybersecurity,bachelor,Foreign Language 2,4,
+Cybersecurity,bachelor,New History of Uzbekistan,4,History of Uzbekistan
+Cybersecurity,bachelor,Philosophy,4,Philosophy
+Cybersecurity,bachelor,Religious Studies,4,Religious study
+Cybersecurity,bachelor,Data Structures and Algorithms,4,
+Computer Engineering,bachelor,Mathematics,10,MATH
+Computer Engineering,bachelor,Chemistry,8,CHEM
+Computer Engineering,bachelor,Physics,8,Physics
+Computer Engineering,bachelor,Drawing,6,Drawing
+Computer Engineering,bachelor,Computer Science,6,ICT
+Computer Engineering,bachelor,Foreign Language (Technical),10,
+Computer Engineering,bachelor,Optional Subject 1,6,
+Computer Engineering,bachelor,Optional Subject 2,6,
+Data Science,master,Data Exploration and Extraction,6,
+Data Science,master,Fundamentals of Data Science,6,
+Data Science,master,Algorithm Design and Analysis,6,
+Data Science,master,Probability & Statistical Inference,6,
+Data Science,master,Data Visualization and Communication,6,
+Data Science,master,Machine Learning,6,
+Data Science,master,Database Systems & Big Data Technologies,6,
+Data Science,master,Cloud Computing,6,
+Data Science,master,Innovation and Project Management,6,
+Data Science,master,Optional Subject,6,
